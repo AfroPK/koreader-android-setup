@@ -1,0 +1,15 @@
+-- Optional KOSync config template (KOReader v2026.07+ schema)
+-- Copy to /sdcard/koreader/settings/kosync.lua (or pass -KosyncUrl / --kosync-url to the installer),
+-- then open Tools -> Progress sync -> Register / Login on the device to enter your password.
+return {
+    ["settings"] = {
+        ["auto_sync"] = true,
+        ["checksum_method"] = 0, -- 0 = partial MD5 binary checksum, 1 = filename
+        ["custom_server"] = "https://your-kosync-server.example.com",
+        ["kosync_hostname"] = "My Android",
+        ["send_metadata"] = false,
+        ["sync_backward"] = 1, -- 1 = prompt, 2 = silent, 3 = disable
+        ["sync_forward"] = 1,
+        ["username"] = "your-username",
+    },
+}
